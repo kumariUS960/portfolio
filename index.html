@@ -192,6 +192,8 @@
   .project-lead dl { margin-top: 1rem; display: grid; gap: 1.25rem clamp(1.5rem, 4vw, 3.5rem); }
   .project-side { display: grid; gap: 0 clamp(2rem, 5vw, 4.5rem); align-items: center; }
   .project-side dl { margin-top: 0.75rem; }
+  .project-pair { margin-top: clamp(3rem, 6vw, 5rem); display: grid; gap: 3rem clamp(2rem, 4vw, 3.5rem); }
+  .project-pair dl { margin-top: 0.75rem; }
 
   /* ---------- Services ---------- */
   .services { background: var(--lilac); padding-block: var(--section); }
@@ -239,6 +241,7 @@
     h1 .join { display: inline; }
     .project-lead dl { grid-template-columns: repeat(3, 1fr); }
     .project-side { grid-template-columns: 7fr 5fr; }
+    .project-pair { grid-template-columns: 1fr 1fr; }
     .service { grid-template-columns: 4fr 7fr; align-items: baseline; }
     .process ol { grid-template-columns: 1fr 1fr; }
     .about-grid { grid-template-columns: 4fr 7fr; }
@@ -341,7 +344,7 @@
   <section class="work" id="work">
     <div class="wrap">
       <h2>Sample projects</h2>
-      <p class="work-intro">These are complete websites for made-up businesses. Open them, press everything, and try them on your phone.</p>
+      <p class="work-intro">Two websites for made-up businesses, and two small apps for everyday problems. Open them, press everything, and try them on your phone.</p>
 
       <article class="project project-lead">
         <a class="shot-link" href="samples/drinks-labels/index.html" tabindex="-1" aria-hidden="true"><img class="shot" src="images/drinks-labels.jpg" width="1600" height="800" alt=""></a>
@@ -365,6 +368,28 @@
           <a class="open" href="samples/bike-shop/index.html">Open the bike shop site</a>
         </div>
       </article>
+
+      <div class="project-pair">
+        <article class="project">
+          <a class="shot-link" href="https://kitchen-guardian-alpha.vercel.app" tabindex="-1" aria-hidden="true"><img class="shot" src="images/kitchen-guardian.jpg" width="1200" height="800" alt="" loading="lazy"></a>
+          <h3>Kitchen Guardian, a shopping list app</h3>
+          <dl>
+            <dt>The need</dt><dd>It’s easy to forget what has run out at home until you’re back from the shop.</dd>
+            <dt>How it works</dt><dd>Mark an item as low or out and it goes on the shopping list. Food that expires soon is shown first.</dd>
+          </dl>
+          <a class="open" href="https://kitchen-guardian-alpha.vercel.app">Open Kitchen Guardian</a>
+        </article>
+
+        <article class="project">
+          <a class="shot-link" href="https://switchpoint-app.vercel.app" tabindex="-1" aria-hidden="true"><img class="shot" src="images/switchpoint.jpg" width="1200" height="800" alt="" loading="lazy"></a>
+          <h3>SwitchPoint, reminders for leaving work</h3>
+          <dl>
+            <dt>The need</dt><dd>A reminder set for six o’clock doesn’t help if you leave at five.</dd>
+            <dt>How it works</dt><dd>Notes are sorted into office, home or anytime. Press “Leaving the office” to see the ones for home.</dd>
+          </dl>
+          <a class="open" href="https://switchpoint-app.vercel.app">Open SwitchPoint</a>
+        </article>
+      </div>
     </div>
   </section>
 
@@ -403,7 +428,8 @@
       <h2>About me</h2>
       <div>
         <p>I’m Kumari, a web developer at the start of my freelance career. I take small, clearly defined projects, so you know exactly what you’re getting and yours gets my full attention.</p>
-        <p>The sites on this page are plain HTML, CSS and JavaScript. That keeps them quick to load, with no paid plugins to renew.</p>
+        <p>For small sites like the drinks labels and the bike shop, I use plain HTML, CSS and JavaScript. That keeps them quick to load, with no paid plugins to renew. For more interactive sites, I use React.</p>
+        <p>I keep learning, too. In August 2026 I finished two GitHub Skills exercises: a fitness tracker built with React, Express and MongoDB, and a teacher login added to a school activities site.</p>
       </div>
     </div>
   </section>
