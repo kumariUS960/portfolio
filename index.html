@@ -176,6 +176,8 @@
   /* ---------- Work ---------- */
   .work { padding-block: var(--section); }
   .work h2 { margin-bottom: 1rem; }
+  .work h2 + .project { margin-top: clamp(2rem, 4vw, 3.5rem); }
+  .work h2.work-samples { margin-top: var(--section); }
   .work-intro { margin-bottom: clamp(2rem, 4vw, 3.5rem); }
 
   .shot { width: 100%; height: auto; border-radius: 10px; border: 2px solid var(--lilac); }
@@ -343,7 +345,19 @@
 <main>
   <section class="work" id="work">
     <div class="wrap">
-      <h2>Sample projects</h2>
+      <h2>Recent work</h2>
+
+      <article class="project project-lead">
+        <img class="shot" src="images/dreamway.jpg" width="1600" height="800" alt="Home page of the Dreamway Constructions and Interiors website, with a modern villa at dusk behind the headline.">
+        <h3>Dreamway, a construction and interiors company</h3>
+        <dl>
+          <div><dt>What visitors can do</dt><dd>Turn 3D rooms around, drag a slider from empty plot to finished villa, and filter projects by type.</dd></div>
+          <div><dt>Getting in touch</dt><dd>Phone, WhatsApp and chat buttons stay on screen, so contacting the company is always one tap away.</dd></div>
+          <div><dt>Built with</dt><dd>React, Three.js and Tailwind CSS, using Lovable, an AI website builder.</dd></div>
+        </dl>
+      </article>
+
+      <h2 class="work-samples">Sample projects</h2>
       <p class="work-intro">Two websites for made-up businesses, and two small apps for everyday problems. Open them, press everything, and try them on your phone.</p>
 
       <article class="project project-lead">
